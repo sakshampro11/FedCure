@@ -1,4 +1,6 @@
-# FedCure
+# FedCure - Privacy-Preserving Federated Learning Framework For Collaborative Healthcare Analysis
+
+![Patent Published](https://img.shields.io/badge/Patent-Published-D4A017?style=flat-square)
 
 **Patent Published** — The patent application associated with FedCure has been published.
 

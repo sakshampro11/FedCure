@@ -1,5 +1,7 @@
 # FedCure
 
+**Patent Published** — The patent application associated with FedCure has been published.
+
 FedCure is a federated-learning demonstration for heart-disease risk prediction. Hospitals train locally and submit model updates; the API aggregates those updates into a shared model without receiving the source CSV files.
 
 > This is an engineering demonstration, not a clinical decision-support system. Do not use it for patient diagnosis, treatment, or emergency care.

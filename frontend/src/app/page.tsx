@@ -53,10 +53,16 @@ export default function Home() {
         <div className="container px-4 md:px-6 mx-auto relative z-10">
           <div className="flex flex-col items-center space-y-8 text-center">
             
-            {/* Badge */}
-            <div className="inline-flex items-center rounded-full border border-blue-200 bg-white/80 px-3 py-1 text-sm font-medium text-blue-700 backdrop-blur-sm shadow-sm ring-1 ring-blue-600/10 animate-in fade-in zoom-in duration-700">
-              <span className="flex h-2 w-2 rounded-full bg-blue-600 mr-2 animate-pulse"></span>
-              Federated Learning Core v1.0
+            {/* Project status badges */}
+            <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+              <div className="inline-flex items-center rounded-full border border-blue-200 bg-white/80 px-3 py-1 text-sm font-medium text-blue-700 backdrop-blur-sm shadow-sm ring-1 ring-blue-600/10 animate-in fade-in zoom-in duration-700">
+                <span className="flex h-2 w-2 rounded-full bg-blue-600 mr-2 animate-pulse"></span>
+                Federated Learning Core v1.0
+              </div>
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50/90 px-3 py-1 text-sm font-semibold text-amber-800 shadow-sm ring-1 ring-amber-500/10" title="Patent application published">
+                <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+                Patent Published
+              </div>
             </div>
 
             <div className="space-y-4 max-w-4xl animate-in fade-in slide-in-from-bottom-4 duration-1000">
